@@ -640,6 +640,105 @@ h1 {
   color: #555;
 }
 
+/* SPOTIFY READER */
+.btn-spotify-connect {
+  font-family: 'Space Grotesk', sans-serif;
+  font-size: 0.6rem;
+  font-weight: 600;
+  letter-spacing: 0.2em;
+  background: transparent;
+  border: 1px solid #1db954;
+  color: #1db954;
+  cursor: pointer;
+  padding: 6px 14px;
+  border-radius: 2px;
+  transition: all 0.2s ease;
+}
+
+.btn-spotify-connect:hover {
+  background: #1db954;
+  color: #0a0a0a;
+}
+
+.spotify-reader {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  align-items: flex-start;
+}
+
+.spotify-controls {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.btn-spotify-toggle {
+  font-family: 'Space Grotesk', sans-serif;
+  font-size: 0.6rem;
+  font-weight: 600;
+  letter-spacing: 0.2em;
+  background: transparent;
+  border: 1px solid #222;
+  color: #333;
+  cursor: pointer;
+  padding: 6px 14px;
+  border-radius: 2px;
+  transition: all 0.2s ease;
+}
+
+.btn-spotify-toggle:hover {
+  border-color: #444;
+  color: #888;
+}
+
+.btn-spotify-toggle--on {
+  border-color: #1db954;
+  color: #1db954;
+}
+
+.btn-spotify-toggle--on:hover {
+  background: #1db95420;
+}
+
+.btn-spotify-disconnect {
+  background: none;
+  border: none;
+  color: #2a2a2a;
+  font-size: 1rem;
+  cursor: pointer;
+  padding: 2px 6px;
+  line-height: 1;
+  transition: color 0.2s ease;
+}
+
+.btn-spotify-disconnect:hover {
+  color: #666;
+}
+
+.spotify-track {
+  font-family: 'Space Grotesk', sans-serif;
+  font-size: 0.7rem;
+  letter-spacing: 0.05em;
+  color: #444;
+  max-width: 340px;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.spotify-track-title {
+  color: #888;
+}
+
+.spotify-track-sep {
+  color: #333;
+}
+
+.spotify-track-artist {
+  color: #555;
+}
+
 /* LOADING */
 .loading {
   font-size: 0.65rem;

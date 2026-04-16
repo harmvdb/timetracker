@@ -2,6 +2,7 @@ import { useState, useEffect } from 'react'
 import { supabase } from './supabaseClient'
 import EditModal from './EditModal'
 import DotMatrix from './DotMatrix'
+import SpotifyReader from './SpotifyReader'
 
 export default function TimeTracker({ session }) {
   const handleLogout = async () => { await supabase.auth.signOut() }
@@ -181,6 +182,8 @@ export default function TimeTracker({ session }) {
           <button className="btn-logout" onClick={handleLogout}>UITLOGGEN</button>
         </div>
       </header>
+
+      <SpotifyReader />
 
       {/* ── Timer ── */}
       <div className="timer-display">
