@@ -648,6 +648,66 @@ h1 {
   padding: 40px 0;
 }
 
+/* SPOTIFY WIDGET */
+.spotify-widget {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  padding: 20px 0;
+}
+
+.spotify-connect-btn {
+  font-family: 'Space Grotesk', sans-serif;
+  font-size: 0.6rem;
+  font-weight: 600;
+  letter-spacing: 0.2em;
+  background: transparent;
+  border: 1px solid #1a2e1a;
+  color: #2a5a2a;
+  cursor: pointer;
+  padding: 6px 14px;
+  border-radius: 2px;
+  transition: all 0.2s ease;
+}
+
+.spotify-connect-btn:hover {
+  border-color: #1db954;
+  color: #1db954;
+}
+
+.spotify-now-playing {
+  font-family: 'Space Grotesk', sans-serif;
+  font-size: 0.72rem;
+  letter-spacing: 0.04em;
+  color: #2a5a2a;
+  flex: 1;
+  min-width: 0;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.spotify-now-playing--active {
+  color: #1db954;
+}
+
+.spotify-disconnect {
+  background: none;
+  border: none;
+  color: #1a2e1a;
+  font-family: 'Space Grotesk', sans-serif;
+  font-size: 0.6rem;
+  letter-spacing: 0.1em;
+  cursor: pointer;
+  padding: 0;
+  flex-shrink: 0;
+  transition: color 0.2s ease;
+}
+
+.spotify-disconnect:hover {
+  color: #555;
+}
+
 /* RESPONSIVE */
 @media (max-width: 480px) {
   body {
