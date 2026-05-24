@@ -2,8 +2,6 @@ import { useState, useEffect } from 'react'
 import { supabase } from './supabaseClient'
 import EditModal from './EditModal'
 import DotMatrix from './DotMatrix'
-import useSpotify from './useSpotify'
-import SpotifyWidget from './SpotifyWidget'
 
 export default function TimeTracker({ session }) {
   const handleLogout = async () => { await supabase.auth.signOut() }
@@ -169,7 +167,6 @@ export default function TimeTracker({ session }) {
 
   const totalSeconds = groupTotal(todayEntries)
   const progress     = estimatedProgress()
-  const spotify      = useSpotify()
 
   // ── Render ────────────────────────────────────────────────────────────────
   if (loading) return <div className="container"><div className="loading">LADEN</div></div>
@@ -184,11 +181,6 @@ export default function TimeTracker({ session }) {
           <button className="btn-logout" onClick={handleLogout}>UITLOGGEN</button>
         </div>
       </header>
-
-      {/* ── Spotify ── */}
-      <SpotifyWidget {...spotify} />
-
-      <div className="divider" />
 
       {/* ── Timer ── */}
       <div className="timer-display">
